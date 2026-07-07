@@ -1,0 +1,14 @@
+# Acme SaaS – Product Overview
+
+Acme is a project management platform for construction teams in Saudi Arabia.
+
+## Plans
+- Starter: $29/month – 5 users, 10 projects, email support
+- Pro: $79/month – 25 users, unlimited projects, priority support, API access
+- Enterprise: custom pricing – SSO, dedicated account manager, Saudi data residency
+
+## Key Features
+- Gantt charts and task tracking
+- Document sharing per project
+- Mobile app (iOS and Android)
+- Arabic and English interface

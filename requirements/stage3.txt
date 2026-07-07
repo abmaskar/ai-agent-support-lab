@@ -1,0 +1,30 @@
+-r base.txt
+
+# Stage 3 – Build AI Applications
+langchain>=0.3.0
+langchain-openai>=0.3.0
+langchain-ollama>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+langsmith>=0.2.0
+
+# Vector databases
+chromadb>=0.6.0
+faiss-cpu>=1.9.0
+
+# Document processing (PDF assistant project)
+pypdf>=5.1.0
+python-docx>=1.1.0
+unstructured>=0.16.0
+
+# Structured outputs & agents
+instructor>=1.7.0
+
+# Web app (AI Lab – project 6)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# MCP (Model Context Protocol)
+mcp>=1.0.0
